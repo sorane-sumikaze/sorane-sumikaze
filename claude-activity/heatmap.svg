@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="719" height="165" viewBox="0 0 719 165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', sans-serif">
-<text x="0" y="14" font-size="14" fill="#1f2328">Claude Code に送ったプロンプト：直近1年で 2,794 件（61 日）</text>
+<text x="0" y="14" font-size="14" fill="#1f2328">Claude Code に送ったプロンプト：直近1年で 2,802 件（63 日）</text>
 <rect x="30" y="44" width="10" height="10" rx="2" fill="#ebedf0"><title>2025-12-21: 0 件</title></rect>
 <rect x="30" y="57" width="10" height="10" rx="2" fill="#ebedf0"><title>2025-12-22: 0 件</title></rect>
 <rect x="30" y="70" width="10" height="10" rx="2" fill="#ebedf0"><title>2025-12-23: 0 件</title></rect>
@@ -236,7 +236,7 @@
 <rect x="446" y="57" width="10" height="10" rx="2" fill="#ebedf0"><title>2026-08-03: 0 件</title></rect>
 <rect x="446" y="70" width="10" height="10" rx="2" fill="#ebedf0"><title>2026-08-04: 0 件</title></rect>
 <rect x="446" y="83" width="10" height="10" rx="2" fill="#e4762c"><title>2026-08-05: 22 件</title></rect>
-<rect x="446" y="96" width="10" height="10" rx="2" fill="#f9cdb5"><title>2026-08-06: 6 件</title></rect>
+<rect x="446" y="96" width="10" height="10" rx="2" fill="#f0a276"><title>2026-08-06: 6 件</title></rect>
 <rect x="446" y="109" width="10" height="10" rx="2" fill="#ebedf0"><title>2026-08-07: 0 件</title></rect>
 <rect x="446" y="122" width="10" height="10" rx="2" fill="#ebedf0"><title>2026-08-08: 0 件</title></rect>
 <rect x="459" y="44" width="10" height="10" rx="2" fill="#ebedf0"><title>2026-08-09: 0 件</title></rect>
@@ -297,7 +297,7 @@
 <rect x="550" y="109" width="10" height="10" rx="2" fill="#bb5000"><title>2026-10-02: 141 件</title></rect>
 <rect x="550" y="122" width="10" height="10" rx="2" fill="#f0a276"><title>2026-10-03: 8 件</title></rect>
 <text x="563" y="38" font-size="10" fill="#59636e">10月</text>
-<rect x="563" y="44" width="10" height="10" rx="2" fill="#f9cdb5"><title>2026-10-04: 6 件</title></rect>
+<rect x="563" y="44" width="10" height="10" rx="2" fill="#f0a276"><title>2026-10-04: 6 件</title></rect>
 <rect x="563" y="57" width="10" height="10" rx="2" fill="#ebedf0"><title>2026-10-05: 0 件</title></rect>
 <rect x="563" y="70" width="10" height="10" rx="2" fill="#bb5000"><title>2026-10-06: 216 件</title></rect>
 <rect x="563" y="83" width="10" height="10" rx="2" fill="#bb5000"><title>2026-10-07: 267 件</title></rect>
@@ -311,14 +311,14 @@
 <rect x="576" y="96" width="10" height="10" rx="2" fill="#e4762c"><title>2026-10-15: 56 件</title></rect>
 <rect x="576" y="109" width="10" height="10" rx="2" fill="#f0a276"><title>2026-10-16: 20 件</title></rect>
 <rect x="576" y="122" width="10" height="10" rx="2" fill="#bb5000"><title>2026-10-17: 139 件</title></rect>
-<rect x="589" y="44" width="10" height="10" rx="2" fill="#f0a276"><title>2026-10-18: 21 件</title></rect>
+<rect x="589" y="44" width="10" height="10" rx="2" fill="#e4762c"><title>2026-10-18: 21 件</title></rect>
 <rect x="589" y="57" width="10" height="10" rx="2" fill="#ebedf0"><title>2026-10-19: 0 件</title></rect>
 <rect x="589" y="70" width="10" height="10" rx="2" fill="#f9cdb5"><title>2026-10-20: 1 件</title></rect>
 <rect x="589" y="83" width="10" height="10" rx="2" fill="#f0a276"><title>2026-10-21: 18 件</title></rect>
 <rect x="589" y="96" width="10" height="10" rx="2" fill="#bb5000"><title>2026-10-22: 84 件</title></rect>
 <rect x="589" y="109" width="10" height="10" rx="2" fill="#f9cdb5"><title>2026-10-23: 3 件</title></rect>
 <rect x="589" y="122" width="10" height="10" rx="2" fill="#f9cdb5"><title>2026-10-24: 1 件</title></rect>
-<rect x="602" y="44" width="10" height="10" rx="2" fill="#f0a276"><title>2026-10-25: 21 件</title></rect>
+<rect x="602" y="44" width="10" height="10" rx="2" fill="#e4762c"><title>2026-10-25: 21 件</title></rect>
 <rect x="602" y="57" width="10" height="10" rx="2" fill="#bb5000"><title>2026-10-26: 92 件</title></rect>
 <rect x="602" y="70" width="10" height="10" rx="2" fill="#bb5000"><title>2026-10-27: 111 件</title></rect>
 <rect x="602" y="83" width="10" height="10" rx="2" fill="#bb5000"><title>2026-10-28: 80 件</title></rect>
@@ -345,7 +345,7 @@
 <rect x="641" y="70" width="10" height="10" rx="2" fill="#ebedf0"><title>2026-11-17: 0 件</title></rect>
 <rect x="641" y="83" width="10" height="10" rx="2" fill="#f9cdb5"><title>2026-11-18: 3 件</title></rect>
 <rect x="641" y="96" width="10" height="10" rx="2" fill="#f0a276"><title>2026-11-19: 12 件</title></rect>
-<rect x="641" y="109" width="10" height="10" rx="2" fill="#f9cdb5"><title>2026-11-20: 6 件</title></rect>
+<rect x="641" y="109" width="10" height="10" rx="2" fill="#f0a276"><title>2026-11-20: 6 件</title></rect>
 <rect x="641" y="122" width="10" height="10" rx="2" fill="#f0a276"><title>2026-11-21: 14 件</title></rect>
 <rect x="654" y="44" width="10" height="10" rx="2" fill="#bb5000"><title>2026-11-22: 145 件</title></rect>
 <rect x="654" y="57" width="10" height="10" rx="2" fill="#e4762c"><title>2026-11-23: 23 件</title></rect>
@@ -375,12 +375,13 @@
 <rect x="693" y="83" width="10" height="10" rx="2" fill="#ebedf0"><title>2026-12-16: 0 件</title></rect>
 <rect x="693" y="96" width="10" height="10" rx="2" fill="#f0a276"><title>2026-12-17: 9 件</title></rect>
 <rect x="693" y="109" width="10" height="10" rx="2" fill="#f0a276"><title>2026-12-18: 9 件</title></rect>
-<rect x="693" y="122" width="10" height="10" rx="2" fill="#ebedf0"><title>2026-12-19: 0 件</title></rect>
-<rect x="706" y="44" width="10" height="10" rx="2" fill="#ebedf0"><title>2026-12-20: 0 件</title></rect>
+<rect x="693" y="122" width="10" height="10" rx="2" fill="#f0a276"><title>2026-12-19: 7 件</title></rect>
+<rect x="706" y="44" width="10" height="10" rx="2" fill="#f9cdb5"><title>2026-12-20: 1 件</title></rect>
+<rect x="706" y="57" width="10" height="10" rx="2" fill="#ebedf0"><title>2026-12-21: 0 件</title></rect>
 <text x="0" y="66" font-size="10" fill="#59636e">月</text>
 <text x="0" y="92" font-size="10" fill="#59636e">水</text>
 <text x="0" y="118" font-size="10" fill="#59636e">金</text>
-<text x="30" y="156" font-size="10" fill="#59636e">2026-12-20 更新</text>
+<text x="30" y="156" font-size="10" fill="#59636e">2026-12-21 更新</text>
 <text x="612" y="156" font-size="10" fill="#59636e">少</text>
 <rect x="628" y="147" width="10" height="10" rx="2" fill="#ebedf0"/>
 <rect x="641" y="147" width="10" height="10" rx="2" fill="#f9cdb5"/>
